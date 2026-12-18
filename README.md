@@ -2,7 +2,7 @@
 
 **Welcome to tiny-frameworks**
 
-Lightweight, focused, and efficient libraries and frameworks for Go and Pharo Smalltalk.
+Lightweight, focused, and efficient libraries and frameworks for Go and Smalltalk.
 
 tiny-frameworks is an independent open-source project family focused on small, reusable frameworks and tools.
 
@@ -25,7 +25,11 @@ Our repositories are primarily hosted and developed on [Codeberg](https://codebe
 
 ### Smalltalk
 
-* **[NexUtils-ST](https://github.com/tiny-frameworks/nexutils-st)** — small, modular, reusable utilities and libraries for Pharo / Smalltalk
+* **[Cuis-Smalltalk](https://github.com/tiny-frameworks/cuis-smalltalk)** — small, modular, reusable utilities and libraries for Cuis-Smalltalk
+applications and services, including logging, JSON-RPC, and peer-to-peer communication.
+* More projects are in development.
+* 
+* **[NexUtils-ST](https://github.com/tiny-frameworks/pharo-smalltalk)** — small, modular, reusable utilities and libraries for Pharo-Smalltalk
 applications and services, including logging, JSON-RPC, and peer-to-peer communication.
 * More projects are in development.
 
