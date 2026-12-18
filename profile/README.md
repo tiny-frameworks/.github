@@ -25,7 +25,11 @@ Our repositories are primarily hosted and developed on [Codeberg](https://codebe
 
 ### Smalltalk
 
-* **[NexUtils-ST](https://github.com/tiny-frameworks/nexutils-st)** — small, modular, reusable utilities and libraries for Pharo / Smalltalk
+* **[Cuis-Smalltalk](https://github.com/tiny-frameworks/cuis-smalltalk)** — small, modular, reusable utilities and libraries for Cuis-Smalltalk
+applications and services, including logging, JSON-RPC, and peer-to-peer communication.
+* More projects are in development.
+* 
+* **[Pharo-Smalltalk](https://github.com/tiny-frameworks/pharo-smalltalk)** — small, modular, reusable utilities and libraries for Pharo-Smalltalk
 applications and services, including logging, JSON-RPC, and peer-to-peer communication.
 * More projects are in development.
 
