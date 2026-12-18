@@ -29,7 +29,7 @@ Our repositories are primarily hosted and developed on [Codeberg](https://codebe
 applications and services, including logging, JSON-RPC, and peer-to-peer communication.
 * More projects are in development.
 * 
-* **[NexUtils-ST](https://github.com/tiny-frameworks/pharo-smalltalk)** — small, modular, reusable utilities and libraries for Pharo-Smalltalk
+* **[Pharo-Smalltalk](https://github.com/tiny-frameworks/pharo-smalltalk)** — small, modular, reusable utilities and libraries for Pharo-Smalltalk
 applications and services, including logging, JSON-RPC, and peer-to-peer communication.
 * More projects are in development.
 
